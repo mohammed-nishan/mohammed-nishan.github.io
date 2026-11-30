@@ -111,3 +111,84 @@
 .confidential-note {
     font-size: 11px;
 }
+
+
+/* ==================================
+   COMPACT LAYOUT & SPACING
+================================== */
+
+/* Reduce hero section height */
+.hero {
+    min-height: 570px;
+    padding-top: 35px;
+    padding-bottom: 45px;
+    gap: 35px;
+}
+
+/* Reduce space above and below sections */
+.content-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+/* Reduce space below section titles */
+.section-heading {
+    margin-bottom: 32px;
+}
+
+/* Reduce space between About columns */
+.about-grid {
+    gap: 55px;
+}
+
+/* Reduce project card spacing */
+.project-grid {
+    gap: 12px;
+}
+
+/* Reduce experience timeline gaps */
+.timeline-item {
+    padding-bottom: 28px;
+}
+
+/* Reduce contact section height */
+.contact-section {
+    padding-top: 75px;
+}
+
+.contact-foot {
+    margin-top: 65px;
+}
+
+/* Reduce space around metrics */
+.metrics-strip {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 650px) {
+    .hero {
+        min-height: auto;
+        padding-top: 45px;
+        padding-bottom: 35px;
+    }
+
+    .content-section {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .about-grid {
+        gap: 25px;
+    }
+
+    .contact-section {
+        padding-top: 55px;
+    }
+}
+
