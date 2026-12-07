@@ -192,3 +192,11 @@
     }
 }
 
+/* Hide the top floating card on mobile */
+@media (max-width: 650px) {
+  .hero-visual .card-top {
+    display: none;
+  }
+}
+
+
